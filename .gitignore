@@ -1,0 +1,32 @@
+# PHP
+*.log
+*.cache
+.htaccess.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment
+.env
+config.local.php
+
+# Temporary files
+*.tmp
+*.temp
+
+# Database
+*.sql
+*.db
+
+# Dependencies (if using Composer)
+/vendor/
+
